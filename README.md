@@ -145,16 +145,16 @@ I own the reliability and infrastructure behind Chronicle's oracle publishing pi
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 13 hrs 45 mins
+Total Time: 10 hrs 40 mins
 
-Other       12 hrs 57 mins        ████████████░░░░░░░░░░░░░   48.51 %
-Markdown    7 hrs 20 mins         ███████░░░░░░░░░░░░░░░░░░   27.51 %
-Bash        2 hrs 48 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.49 %
-Text        2 hrs 18 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.64 %
-Python      42 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.63 %
-YAML        18 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.14 %
-Terraform   15 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.95 %
-Jinja2      1 min                 ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 %
+Other       12 hrs 8 mins         █████████████▒░░░░░░░░░░░   53.19 %
+Markdown    6 hrs 21 mins         ███████░░░░░░░░░░░░░░░░░░   27.90 %
+Text        2 hrs 5 mins          ██▒░░░░░░░░░░░░░░░░░░░░░░   09.17 %
+Bash        1 hr 15 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   05.48 %
+Python      24 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.75 %
+YAML        17 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.30 %
+Terraform   14 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.04 %
+Jinja2      1 min                 ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 %
 ```
 
 <!--END_SECTION:waka-->
