@@ -145,16 +145,16 @@ I own the reliability and infrastructure behind Chronicle's oracle publishing pi
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 17 hrs 36 mins
+Total Time: 20 hrs 8 mins
 
-Other        18 hrs 50 mins        █████████████░░░░░░░░░░░░   51.71 %
-Markdown     7 hrs 19 mins         █████░░░░░░░░░░░░░░░░░░░░   20.11 %
-TypeScript   2 hrs                 █▒░░░░░░░░░░░░░░░░░░░░░░░   05.50 %
-Text         1 hr 59 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   05.46 %
-Python       1 hr 53 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   05.20 %
-Bash         1 hr 14 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   03.42 %
-Astro        1 hr 6 mins           ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.02 %
-Terraform    39 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.80 %
+Other        18 hrs 45 mins        ████████████░░░░░░░░░░░░░   48.22 %
+Markdown     8 hrs 29 mins         █████▒░░░░░░░░░░░░░░░░░░░   21.86 %
+TypeScript   2 hrs 49 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   07.28 %
+Python       2 hrs 16 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.84 %
+Text         1 hr 58 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   05.10 %
+Astro        1 hr 16 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.29 %
+Bash         58 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.50 %
+Terraform    46 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.99 %
 ```
 
 <!--END_SECTION:waka-->
